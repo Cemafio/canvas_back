@@ -1,0 +1,583 @@
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/appsettings.Development.json
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/appsettings.json
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Anma.staticwebassets.endpoints.json
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Anma
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Anma.deps.json
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Anma.runtimeconfig.json
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Anma.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Anma.pdb
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Azure.Core.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Azure.Identity.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Humanizer.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.AspNetCore.OpenApi.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.AspNetCore.Razor.Language.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.Bcl.AsyncInterfaces.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.Build.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.Build.Framework.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.Build.Locator.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.CodeAnalysis.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.CodeAnalysis.CSharp.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.CodeAnalysis.CSharp.Features.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.CodeAnalysis.Elfie.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.CodeAnalysis.Features.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.CodeAnalysis.Razor.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.CodeAnalysis.Scripting.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.CodeAnalysis.Workspaces.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.Data.SqlClient.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.DiaSymReader.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.DotNet.Scaffolding.Shared.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.Design.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.Relational.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.SqlServer.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.Extensions.Caching.Abstractions.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.Extensions.Caching.Memory.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.Extensions.Configuration.Abstractions.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.Extensions.DependencyInjection.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.Extensions.DependencyModel.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.Extensions.Logging.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.Extensions.Logging.Abstractions.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.Extensions.Options.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.Extensions.Primitives.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.Identity.Client.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.Identity.Client.Extensions.Msal.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.IdentityModel.Abstractions.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.IdentityModel.JsonWebTokens.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.IdentityModel.Logging.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.IdentityModel.Protocols.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.IdentityModel.Tokens.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.NET.StringTools.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.OpenApi.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.SqlServer.Server.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.VisualStudio.Web.CodeGeneration.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/dotnet-aspnet-codegenerator-design.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Mono.TextTemplating.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Namotion.Reflection.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Newtonsoft.Json.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/NJsonSchema.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/NJsonSchema.Annotations.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/NJsonSchema.NewtonsoftJson.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/NJsonSchema.Yaml.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/NSwag.Annotations.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/NSwag.AspNetCore.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/NSwag.Core.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/NSwag.Core.Yaml.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/NSwag.Generation.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/NSwag.Generation.AspNetCore.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/NuGet.Common.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/NuGet.Configuration.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/NuGet.DependencyResolver.Core.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/NuGet.Frameworks.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/NuGet.LibraryModel.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/NuGet.Packaging.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/NuGet.ProjectModel.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/NuGet.Protocol.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/NuGet.Versioning.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/System.ClientModel.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/System.CodeDom.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/System.Composition.AttributedModel.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/System.Composition.Convention.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/System.Composition.Hosting.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/System.Composition.Runtime.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/System.Composition.TypedParts.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/System.Configuration.ConfigurationManager.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/System.Formats.Asn1.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/System.IdentityModel.Tokens.Jwt.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/System.Memory.Data.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/System.Reflection.MetadataLoadContext.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/System.Runtime.Caching.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/System.Security.Cryptography.ProtectedData.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/System.Text.Json.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/YamlDotNet.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/af/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/ar/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/az/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/bg/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/bn-BD/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/cs/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/da/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/de/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/el/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/es/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/fa/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/fi-FI/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/fr/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/fr-BE/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/he/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/hr/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/hu/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/hy/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/id/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/is/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/it/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/ja/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/ko-KR/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/ku/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/lv/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/ms-MY/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/mt/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/nb/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/nb-NO/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/nl/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/pl/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/pt/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/ro/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/ru/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/sk/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/sl/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/sr/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/sr-Latn/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/sv/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/th-TH/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/tr/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/uk/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/uz-Cyrl-UZ/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/uz-Latn-UZ/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/vi/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/zh-CN/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/zh-Hans/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/zh-Hant/Humanizer.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.Features.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.Features.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.Features.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.Features.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.Features.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.Features.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.Features.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.Features.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.Features.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.Features.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.Features.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.Features.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.Features.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.Scripting.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.Scripting.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.Scripting.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.Scripting.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.Scripting.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.Scripting.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.Scripting.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.Scripting.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.Scripting.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.Scripting.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.Scripting.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.Scripting.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.Scripting.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/runtimes/unix/lib/net6.0/Microsoft.Data.SqlClient.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/runtimes/win/lib/net6.0/Microsoft.Data.SqlClient.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/runtimes/win-arm/native/Microsoft.Data.SqlClient.SNI.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/runtimes/win/lib/net6.0/System.Runtime.Caching.dll
+/home/visualpivert/Projects/anma/Anma/obj/Debug/net9.0/Anma.csproj.AssemblyReference.cache
+/home/visualpivert/Projects/anma/Anma/obj/Debug/net9.0/Anma.GeneratedMSBuildEditorConfig.editorconfig
+/home/visualpivert/Projects/anma/Anma/obj/Debug/net9.0/Anma.AssemblyInfoInputs.cache
+/home/visualpivert/Projects/anma/Anma/obj/Debug/net9.0/Anma.AssemblyInfo.cs
+/home/visualpivert/Projects/anma/Anma/obj/Debug/net9.0/Anma.csproj.CoreCompileInputs.cache
+/home/visualpivert/Projects/anma/Anma/obj/Debug/net9.0/Anma.MvcApplicationPartsAssemblyInfo.cs
+/home/visualpivert/Projects/anma/Anma/obj/Debug/net9.0/Anma.MvcApplicationPartsAssemblyInfo.cache
+/home/visualpivert/Projects/anma/Anma/obj/Debug/net9.0/scopedcss/bundle/Anma.styles.css
+/home/visualpivert/Projects/anma/Anma/obj/Debug/net9.0/staticwebassets.build.json
+/home/visualpivert/Projects/anma/Anma/obj/Debug/net9.0/staticwebassets.development.json
+/home/visualpivert/Projects/anma/Anma/obj/Debug/net9.0/staticwebassets.build.endpoints.json
+/home/visualpivert/Projects/anma/Anma/obj/Debug/net9.0/staticwebassets/msbuild.Anma.Microsoft.AspNetCore.StaticWebAssets.props
+/home/visualpivert/Projects/anma/Anma/obj/Debug/net9.0/staticwebassets/msbuild.Anma.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+/home/visualpivert/Projects/anma/Anma/obj/Debug/net9.0/staticwebassets/msbuild.build.Anma.props
+/home/visualpivert/Projects/anma/Anma/obj/Debug/net9.0/staticwebassets/msbuild.buildMultiTargeting.Anma.props
+/home/visualpivert/Projects/anma/Anma/obj/Debug/net9.0/staticwebassets/msbuild.buildTransitive.Anma.props
+/home/visualpivert/Projects/anma/Anma/obj/Debug/net9.0/staticwebassets.pack.json
+/home/visualpivert/Projects/anma/Anma/obj/Debug/net9.0/Anma.csproj.Up2Date
+/home/visualpivert/Projects/anma/Anma/obj/Debug/net9.0/Anma.dll
+/home/visualpivert/Projects/anma/Anma/obj/Debug/net9.0/refint/Anma.dll
+/home/visualpivert/Projects/anma/Anma/obj/Debug/net9.0/Anma.pdb
+/home/visualpivert/Projects/anma/Anma/obj/Debug/net9.0/Anma.genruntimeconfig.cache
+/home/visualpivert/Projects/anma/Anma/obj/Debug/net9.0/ref/Anma.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Npgsql.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Npgsql.EntityFrameworkCore.PostgreSQL.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Swashbuckle.AspNetCore.Swagger.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.AspNetCore.Authentication.JwtBearer.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Microsoft.IO.RecyclableMemoryStream.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/System.Reactive.dll
+/home/visualpivert/Projects/anma/Anma/bin/Debug/net9.0/Websocket.Client.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\appsettings.Development.json
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\appsettings.json
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Anma.staticwebassets.endpoints.json
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Anma.exe
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Anma.deps.json
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Anma.runtimeconfig.json
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Anma.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Anma.pdb
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Azure.Core.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Azure.Identity.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Humanizer.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.Build.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.Build.Framework.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.CodeAnalysis.Elfie.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.CodeAnalysis.Features.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.CodeAnalysis.Razor.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.CodeAnalysis.Scripting.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.DiaSymReader.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.DotNet.Scaffolding.Shared.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.IO.RecyclableMemoryStream.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.NET.StringTools.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\dotnet-aspnet-codegenerator-design.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Mono.TextTemplating.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Namotion.Reflection.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Newtonsoft.Json.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\NJsonSchema.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\NJsonSchema.Annotations.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\NJsonSchema.NewtonsoftJson.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\NJsonSchema.Yaml.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Npgsql.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\NSwag.Annotations.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\NSwag.AspNetCore.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\NSwag.Core.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\NSwag.Core.Yaml.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\NSwag.Generation.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\NSwag.Generation.AspNetCore.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\NuGet.Common.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\NuGet.Configuration.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\NuGet.DependencyResolver.Core.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\NuGet.Frameworks.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\NuGet.LibraryModel.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\NuGet.Packaging.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\NuGet.ProjectModel.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\NuGet.Protocol.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\NuGet.Versioning.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\System.ClientModel.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\System.CodeDom.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\System.Composition.Convention.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\System.Composition.Hosting.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\System.Composition.Runtime.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\System.Composition.TypedParts.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\System.Memory.Data.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\System.Reactive.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\System.Reflection.MetadataLoadContext.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\System.Runtime.Caching.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\System.Text.Json.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\Websocket.Client.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\YamlDotNet.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\af\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\ar\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\az\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\bg\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\bn-BD\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\cs\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\da\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\de\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\el\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\es\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\fa\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\fi-FI\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\fr\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\fr-BE\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\he\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\hr\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\hu\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\hy\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\id\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\is\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\it\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\ja\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\ko-KR\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\ku\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\lv\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\ms-MY\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\mt\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\nb\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\nb-NO\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\nl\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\pl\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\pt\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\ro\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\ru\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\sk\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\sl\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\sr\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\sr-Latn\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\sv\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\th-TH\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\tr\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\uk\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\uz-Cyrl-UZ\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\uz-Latn-UZ\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\vi\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\zh-CN\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\zh-Hans\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\zh-Hant\Humanizer.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\obj\Debug\net9.0\Anma.csproj.AssemblyReference.cache
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\obj\Debug\net9.0\Anma.GeneratedMSBuildEditorConfig.editorconfig
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\obj\Debug\net9.0\Anma.AssemblyInfoInputs.cache
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\obj\Debug\net9.0\Anma.AssemblyInfo.cs
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\obj\Debug\net9.0\Anma.csproj.CoreCompileInputs.cache
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\obj\Debug\net9.0\Anma.MvcApplicationPartsAssemblyInfo.cs
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\obj\Debug\net9.0\Anma.MvcApplicationPartsAssemblyInfo.cache
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\obj\Debug\net9.0\Anma.sourcelink.json
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\obj\Debug\net9.0\scopedcss\bundle\Anma.styles.css
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\obj\Debug\net9.0\staticwebassets.build.json
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\obj\Debug\net9.0\staticwebassets.development.json
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\obj\Debug\net9.0\Anma.csproj.Up2Date
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\obj\Debug\net9.0\Anma.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\obj\Debug\net9.0\refint\Anma.dll
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\obj\Debug\net9.0\Anma.pdb
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\obj\Debug\net9.0\Anma.genruntimeconfig.cache
+D:\Etude\Code\Real project\Data_canvas_web\back\Anma\obj\Debug\net9.0\ref\Anma.dll

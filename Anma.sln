@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Anma", "Anma.csproj", "{2004A9D0-DB0E-730A-3808-4CB3CCF3D1DC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2004A9D0-DB0E-730A-3808-4CB3CCF3D1DC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2004A9D0-DB0E-730A-3808-4CB3CCF3D1DC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2004A9D0-DB0E-730A-3808-4CB3CCF3D1DC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2004A9D0-DB0E-730A-3808-4CB3CCF3D1DC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9220A4EF-390F-45AB-AE98-40831E29B78C}
+	EndGlobalSection
+EndGlobal
